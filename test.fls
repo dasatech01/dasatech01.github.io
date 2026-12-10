@@ -1,0 +1,11 @@
+PWD /Users/ahnafsaminakter/Documents/Website
+INPUT /Users/ahnafsaminakter/Library/TinyTeX/texmf.cnf
+INPUT /Users/ahnafsaminakter/Library/TinyTeX/texmf-dist/web2c/texmf.cnf
+INPUT /Users/ahnafsaminakter/Library/TinyTeX/texmf-var/web2c/pdftex/pdflatex.fmt
+INPUT /Users/ahnafsaminakter/Documents/Website/test.tex
+OUTPUT test.log
+INPUT /Users/ahnafsaminakter/Library/TinyTeX/texmf-dist/tex/latex/base/article.cls
+INPUT /Users/ahnafsaminakter/Library/TinyTeX/texmf-dist/tex/latex/base/article.cls
+INPUT /Users/ahnafsaminakter/Library/TinyTeX/texmf-dist/tex/latex/base/size10.clo
+INPUT /Users/ahnafsaminakter/Library/TinyTeX/texmf-dist/tex/latex/base/size10.clo
+INPUT /Users/ahnafsaminakter/Library/TinyTeX/texmf-dist/tex/latex/base/size10.clo
