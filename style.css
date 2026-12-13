@@ -62,6 +62,28 @@ section h1 {
   padding: 0 24px;
 }
 
+section h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 1.0;
+  text-align: left;
+  margin: 100px auto 20px;
+  max-width: 900px;
+  padding: 0 25px;
+}
+
+section h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 25px;
+  font-weight: 500;
+  line-height: 1.3;
+  text-align: left;
+  margin: 100px auto 20px;
+  max-width: 900px;
+  padding: 0 24px;
+}
+
 /* ---------- HERO SECTION ---------- */
 
 .hero {
@@ -122,7 +144,16 @@ section h1 {
   margin: 40px auto;
 }
 
-/* ---------- CONTACT SECTION ---------- */
+.list-wrapper {
+  max-width: 1200px;
+  margin: 80px;
+
+  display: flex;
+  align-items: left;
+  justify-content: left;
+  gap: 20px;
+  flex-wrap: wrap;
+}
 
 /* ---------- CONTACT SECTION ---------- */
 
@@ -186,6 +217,31 @@ footer {
   padding: 60px 20px;
   font-size: 12px;
   opacity: 0.6;
+}
+
+#teaching {
+  justify-content: start;
+  align-items: center;
+  margin: 40px auto;
+  width: 80%;
+}
+
+#teaching h2 {
+  margin: 0;
+  padding: 25px 0;
+}
+
+#teaching .list-wrapper {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+}
+#teaching .list-wrapper h3{
+  margin: 0;
+  padding: 0;
+  text-align: left;
 }
 
 /* ---------- RESPONSIVE ---------- */
